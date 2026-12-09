@@ -57,4 +57,4 @@ jobs:
           app-name: 'pwapp1'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_424468353202438E8120D66C0FED8FDD }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_298A5D09CC224B36A95D08B777A6C1D2 }}
